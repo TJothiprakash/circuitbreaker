@@ -1,0 +1,5 @@
+com\monorepo\post\CircuitSubscriber.class
+com\monorepo\post\PostServiceApplication.class
+com\monorepo\post\ProfileClient.class
+com\monorepo\post\PostController.class
+com\monorepo\post\RedisConfig.class

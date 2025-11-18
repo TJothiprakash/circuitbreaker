@@ -1,0 +1,5 @@
+com\monorepo\circuitbreaker\RedisConfig.class
+com\monorepo\circuitbreaker\CircuitBreakerMonitor.class
+com\monorepo\circuitbreaker\HealthChecker.class
+com\monorepo\circuitbreaker\CircuitBreakerServiceApplication.class
+com\monorepo\circuitbreaker\CircuitStatePublisher.class

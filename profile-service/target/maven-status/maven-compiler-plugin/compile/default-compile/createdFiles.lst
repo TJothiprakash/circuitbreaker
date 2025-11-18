@@ -1,0 +1,4 @@
+com\monorepo\profile\RedisConfig.class
+com\monorepo\profile\ProfileServiceApplication.class
+com\monorepo\profile\ProfileController.class
+com\monorepo\profile\CircuitSubscriber.class
